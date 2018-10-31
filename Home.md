@@ -21,3 +21,8 @@ Each part is measured in terms of execution times and the calculation of the spe
 * Work Stealing Technique
 * Java.util.concurrent provided by a group of experts led by Doug Lea
 * very extensive usage of the java.util.concurrent.CyclicBarrier package
+
+## Asintotic Time & Speed-Up:
+With a 4 core and 8 Thread the Speed-Up is even 6.5
+
+![Speed-Up](http://simonececcarelli.altervista.org/concurrentProgramming/speedup.png)
